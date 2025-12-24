@@ -1,0 +1,40 @@
+{
+  "user": [
+    {
+      "name": "Montu",
+      "age": "29",
+      "email": "ab@gmail.com",
+      "id": "0965"
+    },
+    {
+      "name": "Amrita",
+      "email": "ab@gmail.com",
+      "age": "29",
+      "id": "1335"
+    },
+    {
+      "name": "Pratika",
+      "email": "ab@gmail.com",
+      "age": "29",
+      "id": "64e7"
+    },
+    {
+      "name": "Prakeetaaa",
+      "email": "ab@gmail.com",
+      "age": "29",
+      "id": "e18c"
+    },
+    {
+      "name": "Pratyusha",
+      "email": "ab@gmail.com",
+      "age": "29",
+      "id": "7f13"
+    },
+    {
+      "name": "kashi",
+      "email": "ab@gmail.com",
+      "age": "29",
+      "id": "06fb"
+    }
+  ]
+}
